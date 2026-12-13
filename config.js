@@ -4,7 +4,7 @@
 
 // ১. Google Apps Script এর Web App URL (সেটআপের পর এখানে বসান)
 //    উদাহরণ: "https://script.google.com/macros/s/AKfy.../exec"
-var SHEET_URL = "https://script.google.com/macros/s/AKfycbxAyfwoTc1596Z9VwFR-S1YTbGCc1zXiOgoLCNfWSS0iVun1RC2UN4rIlz3N9vvpX_mZw/exec";
+var SHEET_URL = "https://script.google.com/macros/s/AKfycbwpvVfNYXSbpqLfCHDXCyabvbRWJI6T1LaLT-Y0TUTTEwmioDdElI_7ZwjpWJGwa3hi-w/exec";
 
 // ২. অতিরিক্ত সেটিংস
 var SETTINGS = {
