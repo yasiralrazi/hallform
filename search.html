@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="bn" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0f766e">
+  <meta name="robots" content="noindex, nofollow">
+  <title>ছাত্র খুঁজুন | হল ফরম</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E🕌%3C/text%3E%3C/svg%3E">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header class="navbar">
+    <div class="brand">
+      <span class="brand-icon"><i class="fa-solid fa-mosque"></i></span>
+      <span class="brand-text">দারুননাজাত সিদ্দীকিয়া কামিল মাদরাসা</span>
+    </div>
+    <div class="nav-actions">
+      <a href="guide.html#admin" class="icon-btn" title="ব্যবহার নির্দেশিকা" aria-label="ব্যবহার নির্দেশিকা"><i class="fa-solid fa-circle-question"></i></a>
+      <a href="index.html" class="icon-btn" title="ফর্মে ফিরুন" aria-label="ফর্মে ফিরুন"><i class="fa-solid fa-file-pen"></i></a>
+      <button type="button" class="icon-btn" id="themeBtn" title="ডার্ক / লাইট মোড" aria-label="ডার্ক বা লাইট মোড">
+        <i class="fa-solid fa-moon" id="themeIcon"></i>
+      </button>
+    </div>
+  </header>
+
+  <section class="hero hero-small">
+    <div class="hero-inner">
+      <span class="hero-badge"><i class="fa-solid fa-magnifying-glass"></i></span>
+      <h1>ছাত্র খুঁজুন</h1>
+      <p class="hero-sub">আইডি, নাম বা মোবাইল নম্বর দিয়ে</p>
+    </div>
+  </section>
+
+  <main class="container">
+
+    <!-- পাসওয়ার্ড বক্স (Lock) -->
+    <section class="card lock-box" id="lockBox">
+      <div class="lock-icon"><i class="fa-solid fa-lock"></i></div>
+      <h2 style="justify-content:center;">কর্তৃপক্ষের প্রবেশ</h2>
+      <p class="step-desc">এই পাতা শুধু কর্তৃপক্ষের জন্য। পাসওয়ার্ড দিন।</p>
+      <div class="field">
+        <div class="input-wrap"><i class="fa-solid fa-key"></i>
+          <input type="password" id="keyInput" placeholder="পাসওয়ার্ড" autocomplete="off" aria-describedby="keyError">
+          <button type="button" class="eye-btn" id="eyeBtn" aria-label="পাসওয়ার্ড দেখান"><i class="fa-solid fa-eye"></i></button>
+        </div>
+        <small class="error" id="keyError" role="alert"></small>
+      </div>
+      <button type="button" class="btn primary" id="unlockBtn" style="margin-top:10px;width:100%;">
+        <i class="fa-solid fa-unlock"></i> প্রবেশ করুন
+      </button>
+    </section>
+
+    <!-- খোঁজার অংশ (Search) -->
+    <section id="searchBox" style="display:none;">
+      <div class="card search-card">
+        <div class="search-bar">
+          <div class="input-wrap">
+            <i class="fa-solid fa-magnifying-glass"></i>
+            <input type="search" id="searchInput" placeholder="আইডি / নাম / মোবাইল নম্বর লিখুন" autocomplete="off">
+          </div>
+          <button type="button" class="btn primary" id="searchBtn"><i class="fa-solid fa-search"></i> খুঁজুন</button>
+          <button type="button" class="btn ghost" id="lockBtn"><i class="fa-solid fa-lock"></i> লক</button>
+        </div>
+        <div class="chip-row" id="chipRow" aria-label="জামায়াত অনুযায়ী ফিল্টার"></div>
+      </div>
+
+      <div class="search-meta">
+        <p class="search-info" id="searchInfo" role="status" aria-live="polite"></p>
+        <div class="meta-actions">
+          <button type="button" class="btn ghost small" id="csvBtn" hidden><i class="fa-solid fa-file-csv"></i> CSV (Excel)</button>
+        </div>
+      </div>
+      <div class="result-list" id="resultList"></div>
+      <div class="more-wrap"><button type="button" class="btn ghost" id="moreBtn" hidden><i class="fa-solid fa-angles-down"></i> আরও দেখুন</button></div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>© দারুননাজাত সিদ্দীকিয়া কামিল মাদরাসা · রিয়াজুল জান্নাত-৪ ছাত্রাবাস</p>
+  </footer>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="config.js"></script>
+  <script src="search.js"></script>
+</body>
+</html>

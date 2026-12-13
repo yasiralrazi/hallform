@@ -1,1 +1,244 @@
+<!DOCTYPE html>
+<html lang="bn" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0f766e">
+  <title>হল ফরম | দারুননাজাত সিদ্দীকিয়া কামিল মাদরাসা</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E🕌%3C/text%3E%3C/svg%3E">
 
+  <!-- ফন্ট (Font) ও আইকন (Icons: Font Awesome) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <a class="skip-link" href="#hallForm">ফর্মে যান</a>
+
+  <!-- ========== উপরের মেনু (Navbar) ========== -->
+  <header class="navbar">
+    <div class="brand">
+      <span class="brand-icon"><i class="fa-solid fa-mosque"></i></span>
+      <span class="brand-text">দারুননাজাত সিদ্দীকিয়া কামিল মাদরাসা</span>
+    </div>
+    <div class="nav-actions">
+      <a href="guide.html" class="icon-btn" title="ব্যবহার নির্দেশিকা" aria-label="ব্যবহার নির্দেশিকা"><i class="fa-solid fa-circle-question"></i></a>
+      <button type="button" class="icon-btn" id="themeBtn" title="ডার্ক / লাইট মোড" aria-label="ডার্ক বা লাইট মোড">
+        <i class="fa-solid fa-moon" id="themeIcon"></i>
+      </button>
+      <a href="search.html" class="icon-btn" title="তথ্য খুঁজুন" aria-label="তথ্য খুঁজুন"><i class="fa-solid fa-magnifying-glass"></i></a>
+      <button type="button" class="icon-btn" id="printTopBtn" title="প্রিন্ট" aria-label="প্রিন্ট">
+        <i class="fa-solid fa-print"></i>
+      </button>
+    </div>
+  </header>
+
+  <!-- ========== হিরো (Hero) ========== -->
+  <section class="hero">
+    <div class="hero-inner">
+      <span class="hero-badge"><i class="fa-solid fa-mosque"></i></span>
+      <p class="hero-tag"><i class="fa-solid fa-location-dot"></i> সারুলিয়া, ডেমরা, ঢাকা-১৩৬১</p>
+      <h1>হল ফরম</h1>
+      <p class="hero-sub">রিয়াজুল জান্নাত-৪ ছাত্রাবাস</p>
+    </div>
+  </section>
+
+  <main class="container">
+
+    <!-- শুরুর নির্দেশনা (বন্ধ করা যায়) -->
+    <aside class="intro-card" id="introCard">
+      <button type="button" class="intro-close" id="introClose" aria-label="বন্ধ করুন"><i class="fa-solid fa-xmark"></i></button>
+      <div class="intro-icon"><i class="fa-solid fa-lightbulb"></i></div>
+      <div>
+        <h3>শুরু করার আগে</h3>
+        <ul>
+          <li><i class="fa-solid fa-clock"></i> ৪টি ধাপ, সময় লাগবে প্রায় ৫-১০ মিনিট।</li>
+          <li><i class="fa-solid fa-cloud-arrow-up"></i> আপনার লেখা নিজে নিজেই সংরক্ষিত হয় — ভুলে ট্যাব বন্ধ হলেও হারাবে না।</li>
+          <li><i class="fa-solid fa-keyboard"></i> সংখ্যা বাংলা বা ইংরেজি — যেকোনোটিতে লিখতে পারবেন।</li>
+          <li><i class="fa-solid fa-book"></i> বিস্তারিত দেখুন <a href="guide.html">ব্যবহার নির্দেশিকা</a>।</li>
+        </ul>
+      </div>
+    </aside>
+
+    <!-- অগ্রগতি (Progress) -->
+    <div class="progress" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-valuenow="25" id="progressWrap"><div class="progress-bar" id="progressBar"></div></div>
+
+    <!-- ধাপ (Stepper) -->
+    <ol class="stepper" id="stepper">
+      <li class="step-dot" data-step="0"><button type="button" class="step-btn" aria-label="ধাপ ১: ছাত্র"><span class="dot"><i class="fa-solid fa-user-graduate"></i></span><span class="dot-label">ছাত্র</span></button></li>
+      <li class="step-dot" data-step="1"><button type="button" class="step-btn" aria-label="ধাপ ২: অভিভাবক"><span class="dot"><i class="fa-solid fa-people-roof"></i></span><span class="dot-label">অভিভাবক</span></button></li>
+      <li class="step-dot" data-step="2"><button type="button" class="step-btn" aria-label="ধাপ ৩: যোগাযোগ"><span class="dot"><i class="fa-solid fa-phone"></i></span><span class="dot-label">যোগাযোগ</span></button></li>
+      <li class="step-dot" data-step="3"><button type="button" class="step-btn" aria-label="ধাপ ৪: নিয়ম ও অঙ্গীকার"><span class="dot"><i class="fa-solid fa-file-signature"></i></span><span class="dot-label">নিয়ম ও অঙ্গীকার</span></button></li>
+    </ol>
+    <p class="step-caption" id="stepCaption" aria-live="polite"></p>
+
+    <form id="hallForm" class="card" novalidate>
+
+      <!-- স্প্যাম ঠেকানোর লুকানো ঘর (এটি পূরণ করবেন না) -->
+      <div class="hp" aria-hidden="true">
+        <label for="website">ওয়েবসাইট</label>
+        <input type="text" id="website" tabindex="-1" autocomplete="off">
+      </div>
+
+      <!-- ===== ধাপ ১: ছাত্রের তথ্য ===== -->
+      <section class="step" data-step="0">
+        <h2><i class="fa-solid fa-user-graduate"></i> ছাত্রের তথ্য</h2>
+        <p class="step-desc">লাল তারকা (<span class="req">*</span>) চিহ্নিত ঘরগুলো অবশ্যই পূরণ করতে হবে।</p>
+
+        <div class="photo-row">
+          <label class="photo-box" for="photo" id="photoBox" tabindex="0">
+            <i class="fa-solid fa-camera"></i>
+            <span>ছবি যোগ করুন</span>
+          </label>
+          <input type="file" id="photo" accept="image/*" hidden>
+          <div class="photo-side">
+            <p class="hint"><i class="fa-solid fa-circle-info"></i> সদ্য তোলা পরিষ্কার ছবি দিন। ছবি নিজে থেকেই ছোট করে নেওয়া হবে।</p>
+            <button type="button" class="link-btn danger-link" id="photoRemove" hidden><i class="fa-solid fa-xmark"></i> ছবি সরান</button>
+          </div>
+        </div>
+
+        <div class="grid" id="grid0"></div>
+        <p class="age-text" id="ageText"></p>
+      </section>
+
+      <!-- ===== ধাপ ২: অভিভাবকের তথ্য ===== -->
+      <section class="step" data-step="1">
+        <h2><i class="fa-solid fa-people-roof"></i> অভিভাবকের তথ্য</h2>
+        <p class="step-desc">পিতা, মাতা বা অভিভাবক — অন্তত একজনের নাম দিতে হবে।</p>
+        <div class="grid" id="grid1"></div>
+      </section>
+
+      <!-- ===== ধাপ ৩: মোবাইল ও কাগজপত্র ===== -->
+      <section class="step" data-step="2">
+        <h2><i class="fa-solid fa-phone"></i> মোবাইল নম্বর</h2>
+        <p class="step-desc">জরুরি প্রয়োজনে এই নম্বরগুলোতে যোগাযোগ করা হবে। নম্বর ০১ দিয়ে শুরু, ১১ সংখ্যার।</p>
+        <div class="grid" id="grid2"></div>
+
+        <h3><i class="fa-solid fa-folder-open"></i> প্রয়োজনীয় কাগজপত্র</h3>
+        <p class="step-desc">হলে ফরমের সাথে নিচের কাগজগুলো জমা দিতে হবে। প্রস্তুত থাকলে টিক দিন।</p>
+        <div class="checklist">
+          <label class="check"><input type="checkbox" id="doc1"><span>ছাত্রের সদ্য ধারণকৃত এক কপি ছবি</span></label>
+          <label class="check"><input type="checkbox" id="doc2"><span>ছাত্রের অনলাইন ইংরেজি জন্মনিবন্ধনের ফটোকপি</span></label>
+          <label class="check"><input type="checkbox" id="doc3"><span>মা-বাবার জাতীয় পরিচয় পত্রের ফটোকপি</span></label>
+        </div>
+      </section>
+
+      <!-- ===== ধাপ ৪: নিয়মাবলী ও অঙ্গীকার ===== -->
+      <section class="step" data-step="3">
+        <h2><i class="fa-solid fa-scale-balanced"></i> ছাত্রাবাসের নিয়মাবলী</h2>
+        <p class="step-desc">অনুগ্রহ করে সব নিয়ম মনোযোগ দিয়ে পড়ুন।</p>
+
+        <ol class="rules">
+          <li>মাদরাসার আদর্শের পরিপন্থী কোনো কাজে সম্পৃক্ত হওয়া যাবে না।</li>
+          <li>কোনো প্রকার রাজনৈতিক দল বা সংগঠনের সাথে যুক্ত হওয়া যাবে না।</li>
+          <li>ছুটি/অনুমতি ছাড়া হল ত্যাগ করা যাবে না।</li>
+          <li>প্রতি মাসের নির্ধারিত দিনে ছুটি দেওয়া হবে। মাসিক ছুটিতে বাসায় গেলে, নির্ধারিত দিনে হলে উপস্থিত হওয়া বাধ্যতামূলক।</li>
+          <li>অতীব জরুরী ছাড়া অভিভাবক ছুটি চাইবে না।</li>
+          <li>হলের ফরম সংগ্রহ করে, তা পূরণ করে জমা দিতে হবে।</li>
+          <li>কোনো শিক্ষার্থী অনুমতি ছাড়া হলের বাহিরে যেতে পারবে না।</li>
+          <li>কোনো শিক্ষার্থী অন্য কারো ব্যবহৃত জিনিস ব্যবহার করতে পারবে না।</li>
+          <li>কেউ ব্যক্তিগত মোবাইল ব্যবহার করতে পারবে না। হল থেকে বাসায় যোগাযোগের জন্য গ্রুপভিত্তিক মোবাইল দেওয়া হবে।</li>
+          <li>হল থেকে দেওয়া জিনিস কর্তৃপক্ষ কর্তৃক নির্ধারিত সময় এবং সীমার ভিতরে ব্যবহার্য।</li>
+          <li>প্রত্যেক শিক্ষার্থী কর্তৃপক্ষের সকল সিদ্ধান্ত মানতে বাধ্য থাকবে।</li>
+        </ol>
+
+        <div class="info-grid">
+          <div class="info-box ok">
+            <h4><i class="fa-solid fa-circle-check"></i> হলে প্রয়োজনীয় জিনিসপত্র</h4>
+            <p>ফোল্ডিং বিছানা, বালিশ, বালিশের কভার, কমপক্ষে ২ টি বিছানার চাদর, ২ টি লুঙ্গী, বোতল, মগ, প্লেট, পাগড়ি, জায়নামায, মিসওয়াক, হ্যাঙ্গার, টিস্যু।</p>
+          </div>
+          <div class="info-box no">
+            <h4><i class="fa-solid fa-ban"></i> যা ব্যবহার করা / রাখা নিষেধ</h4>
+            <p>ট্রাংক, তোষক, শার্ট, প্যান্ট, কলার ওয়ালা পানজাবি, ট্রাওজার, হিটার, কাপড় ইস্ত্রি, মোবাইল, সিম, মেমরি কার্ড, হেড ফোন ইত্যাদি সহ সকল প্রকার ইলেকট্রনিক ডিভাইস।</p>
+          </div>
+        </div>
+
+        <p class="warn"><i class="fa-solid fa-triangle-exclamation"></i> যদি এরূপ কোনো কিছু কোনো শিক্ষার্থীর নিকট পাওয়া যায়, তবে তা বাজেয়াপ্ত করা হবে এবং আবাসিক কর্তৃপক্ষের সিদ্ধান্তই বাস্তবায়িত হবে।</p>
+        <p class="warn strong"><i class="fa-solid fa-circle-exclamation"></i> বি.দ্র.: যদি কোনো শিক্ষার্থী বছরের মাঝে হল ত্যাগ করে, তাকে অবশ্যই পূর্ণ বছরের সিট ভাড়া পরিশোধ করে যেতে হবে।</p>
+
+        <div class="agree-box">
+          <label class="check">
+            <input type="checkbox" id="agree">
+            <span>আমি এই মর্মে অঙ্গীকার করছি যে, হল কর্তৃক নির্ধারিত সকল নিয়ম-কানুন মেনে হলে অবস্থান করবো।</span>
+          </label>
+          <small class="error" id="err-agree"></small>
+
+          <div class="field">
+            <label for="agreeName">অঙ্গীকারকারীর নাম <span class="req">*</span></label>
+            <div class="input-wrap"><i class="fa-solid fa-signature"></i>
+              <input type="text" id="agreeName" autocomplete="off" placeholder="অভিভাবক বা ছাত্রের নাম">
+            </div>
+            <small class="error" id="err-agreeName"></small>
+          </div>
+        </div>
+
+        <h3 class="no-print"><i class="fa-solid fa-list-check"></i> তথ্যের সারসংক্ষেপ</h3>
+        <p class="step-desc no-print">জমা দেওয়ার আগে সব তথ্য একবার দেখে নিন। ভুল থাকলে "সম্পাদনা" চাপুন।</p>
+        <div id="summary" class="no-print"></div>
+
+        <div class="actions no-print">
+          <button type="button" class="btn ghost" id="printBtn"><i class="fa-solid fa-print"></i> প্রিন্ট / PDF</button>
+          <button type="button" class="btn ghost" id="downloadBtn"><i class="fa-solid fa-download"></i> ডাউনলোড (JSON)</button>
+          <button type="button" class="btn danger" id="resetBtn"><i class="fa-solid fa-trash-can"></i> মুছে ফেলুন</button>
+        </div>
+      </section>
+
+      <!-- নেভিগেশন বাটন (Navigation buttons) -->
+      <div class="nav-buttons">
+        <button type="button" class="btn ghost" id="prevBtn"><i class="fa-solid fa-arrow-left"></i> আগের ধাপ</button>
+        <span class="draft-text" id="draftText"><i class="fa-solid fa-cloud-arrow-up"></i> স্বয়ংক্রিয় সংরক্ষণ চালু</span>
+        <button type="button" class="btn primary" id="nextBtn">পরের ধাপ <i class="fa-solid fa-arrow-right"></i></button>
+        <button type="submit" class="btn primary" id="submitBtn"><i class="fa-solid fa-paper-plane"></i> জমা দিন (Submit)</button>
+      </div>
+    </form>
+
+    <!-- কর্তৃপক্ষের যোগাযোগ (config.js থেকে আসে) -->
+    <section class="card contact-section" id="contactSection">
+      <h2><i class="fa-solid fa-headset"></i> কর্তৃপক্ষের যোগাযোগ</h2>
+      <div class="contact-grid" id="contactGrid"></div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>© দারুননাজাত সিদ্দীকিয়া কামিল মাদরাসা · রিয়াজুল জান্নাত-৪ ছাত্রাবাস</p>
+    <p><a href="guide.html">ব্যবহার নির্দেশিকা</a> · <a href="search.html">তথ্য খুঁজুন (কর্তৃপক্ষ)</a></p>
+  </footer>
+
+  <!-- জমা সফল হওয়ার বার্তা -->
+  <div class="modal" id="successModal" hidden role="dialog" aria-modal="true" aria-labelledby="successTitle">
+    <div class="modal-box">
+      <div class="check-anim"><svg viewBox="0 0 52 52"><circle cx="26" cy="26" r="24" fill="none"/><path d="M14 27l8 8 16-17" fill="none"/></svg></div>
+      <h2 id="successTitle" style="justify-content:center;">জমা সফল হয়েছে</h2>
+      <p class="modal-text" id="successText">আপনার তথ্য কর্তৃপক্ষের কাছে পৌঁছেছে।</p>
+      <div class="ref-box">
+        <small>আপনার রেফারেন্স নং</small>
+        <strong id="refNo">-</strong>
+        <button type="button" class="link-btn" id="copyRef"><i class="fa-regular fa-copy"></i> কপি</button>
+      </div>
+      <ol class="next-steps">
+        <li>ফরমটি <b>প্রিন্ট</b> করুন (২ পাতা)।</li>
+        <li>ছাত্র ও অভিভাবক <b>স্বাক্ষর</b> করুন।</li>
+        <li>প্রয়োজনীয় কাগজপত্রসহ <b>হলে জমা</b> দিন।</li>
+      </ol>
+      <div class="modal-actions">
+        <button type="button" class="btn primary" id="successPrint"><i class="fa-solid fa-print"></i> প্রিন্ট / PDF</button>
+        <button type="button" class="btn ghost" id="successClose">ফর্মে ফিরুন</button>
+        <button type="button" class="btn ghost" id="successNew"><i class="fa-solid fa-plus"></i> নতুন ফরম</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- ছোট বার্তা (Toast) -->
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <!-- প্রিন্টের জন্য ২ পাতার ছাপার লেআউট (JS দিয়ে ভরা হয়) -->
+  <div class="print-sheet" id="printSheet"></div>
+
+  <script src="config.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
